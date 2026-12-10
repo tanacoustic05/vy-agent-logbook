@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crisp Oak — Concept Proposal · Stone Oak Pkwy, San Antonio TX</title>
+<style>
+  :root{
+    --cream:#f7f1e3; --oak:#1e4d3b; --oak2:#2e6b52; --orange:#d96b2b; --ink:#22271f;
+    --paper:#fffdf7; --line:#d8cfba;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  .page{max-width:900px;margin:0 auto;background:var(--paper);padding:48px 56px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+  header{border-bottom:4px double var(--oak);padding-bottom:18px;margin-bottom:26px}
+  .kicker{font-family:Verdana,Arial,sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--orange);margin:0 0 8px}
+  h1{font-size:44px;margin:0 0 4px;color:var(--oak);letter-spacing:.5px}
+  .sub{font-style:italic;font-size:17px;margin:0 0 6px}
+  .meta{font-family:Verdana,Arial,sans-serif;font-size:11px;color:#6b6656;margin-top:10px}
+  h2{font-family:Verdana,Arial,sans-serif;font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--oak);border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:36px}
+  h3{font-family:Verdana,Arial,sans-serif;font-size:12.5px;color:var(--oak2);margin-bottom:4px}
+  p{margin:10px 0}
+  ul{margin:8px 0 14px;padding-left:22px}
+  li{margin:5px 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .card{background:var(--cream);border:1px solid var(--line);padding:14px 16px;border-radius:6px}
+  .tag{display:inline-block;font-family:Verdana,Arial,sans-serif;font-size:10px;letter-spacing:1px;text-transform:uppercase;background:var(--oak);color:var(--cream);padding:3px 9px;border-radius:99px;margin-right:6px}
+  .tag.orange{background:var(--orange)}
+  /* ---------- storefront mockup ---------- */
+  .mockup-wrap{background:#e8e2d2;border:1px solid var(--line);border-radius:8px;padding:22px;margin-top:14px}
+  .storefront{background:#cfd8cf;border:2px solid #9aa79a;border-radius:6px;overflow:hidden}
+  .facade{background:linear-gradient(#f4ead6,#ecdfc4);padding:0 0 0 0}
+  .signband{background:var(--oak);text-align:center;padding:22px 12px 18px;position:relative}
+  .signband .name{font-family:Georgia,serif;font-size:54px;letter-spacing:6px;color:var(--cream);font-weight:bold}
+  .signband .tagline{font-family:Verdana,sans-serif;font-size:12px;letter-spacing:4px;color:#e9c46a;text-transform:uppercase;margin-top:6px}
+  .signband .accent{height:6px;background:repeating-linear-gradient(90deg,var(--orange) 0 26px,#b5551f 26px 40px)}
+  .cols{display:grid;grid-template-columns:2.2fr 1fr;gap:0;border-top:6px solid #b5551f}
+  .glass{background:linear-gradient(160deg,#dfe9e4,#c2d2c8 60%,#d8e2da);padding:18px;position:relative}
+  .windowdecal{position:absolute;top:14px;left:16px;right:16px;bottom:14px;border:2px solid rgba(30,77,59,.55);border-radius:4px;padding:12px;font-family:Verdana,sans-serif;font-size:11px;color:#1e4d3b;background:rgba(255,255,255,.35)}
+  .decal-big{font-size:15px;font-weight:bold;margin-bottom:4px}
+  .door{background:linear-gradient(#2e6b52,#1e4d3b);width:100%;height:100%;min-height:210px;position:relative}
+  .door .push{position:absolute;left:18%;right:18%;top:46%;height:12px;background:#c9c2ae;border-radius:3px}
+  .door .glass2{position:absolute;inset:12px 12px 40px;background:linear-gradient(160deg,#cfe0d6,#9dbfae);border:3px solid #143528;border-radius:3px}
+  .door .hours{position:absolute;bottom:8px;left:0;right:0;text-align:center;color:#f7f1e3;font-family:Verdana,sans-serif;font-size:10px;letter-spacing:2px}
+  .menuboard{background:#26221a;color:#f3e9d2;padding:18px 20px;font-family:Verdana,sans-serif;font-size:12px}
+  .menuboard h4{margin:0 0 10px;font-size:12px;letter-spacing:3px;color:#e9c46a;text-transform:uppercase;border-bottom:1px solid #4a4436;padding-bottom:6px}
+  .menuboard .row{display:flex;justify-content:space-between;margin:7px 0;gap:10px}
+  .menuboard .dots{margin-top:12px;display:flex;gap:8px}
+  .menuboard .sauce{width:16px;height:16px;border-radius:50%;border:2px solid #f3e9d2}
+  .sidewalk{height:16px;background:repeating-linear-gradient(90deg,#b9b4a4 0 60px,#a9a496 60px 62px)}
+  .palette{display:flex;gap:10px;margin-top:14px}
+  .sw{flex:1;border-radius:6px;padding:10px 6px;text-align:center;font-family:Verdana,sans-serif;font-size:10px;color:#fff;letter-spacing:1px}
+  .note{font-size:12.5px;color:#6b6656;font-style:italic}
+  footer{margin-top:40px;border-top:4px double var(--oak);padding-top:14px;font-family:Verdana,Arial,sans-serif;font-size:11px;color:#6b6656}
+  @media print{ body{background:#fff} .page{border:none;max-width:none} }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <p class="kicker">Concept Conversion Proposal · Prepared for the Owner</p>
+  <h1>CRISP OAK</h1>
+  <p class="sub">"Stack It Your Way." — a build-your-own breaded chicken sandwich &amp; tenders restaurant</p>
+  <p class="meta">Proposed conversion of the existing pizza franchise location · Stone Oak Parkway, San Antonio, Texas · December 2026</p>
+</header>
+
+<h2>1 · The Name</h2>
+<p><strong>Crisp Oak</strong> does three jobs at once. It points to the corner it lives on — Stone <em>Oak</em> Parkway — so regulars and first-timers instantly know where to find it. It names the product: <em>crisp</em> is the single word customers use when they describe great breaded chicken. And it is short enough to own: five letters on a marquee, one clean hashtag, a logo that fits a sign band, a delivery-app tile, and a T-shirt.</p>
+<ul>
+  <li><strong>Local anchor:</strong> "Oak" ties the brand to Stone Oak and the surrounding far-north-central neighborhoods without copying any existing franchise name.</li>
+  <li><strong>Appetite cue:</strong> "Crisp" sells the texture that separates a great breaded sandwich from a soggy one.</li>
+  <li><strong>Room to grow:</strong> Crisp Oak Fries, Crisp Oak Sauce, Crisp Oak Club — the name stretches across the menu instead of locking it to one item.</li>
+  <li><strong>Easy to say, easy to spell:</strong> two everyday English words; no puns that wear out, nothing that needs explaining on the phone.</li>
+</ul>
+
+<h2>2 · Why This Fits Stone Oak</h2>
+<p>Stone Oak Parkway is one of San Antonio's busiest suburban corridors: a dense medical-office cluster, established subdivisions, schools and youth-sports venues, and all-day two-way traffic. That mix rewards exactly one kind of restaurant — a fast-casual spot where a family, a clinic crew, or a carload of teenagers can each get <em>their own</em> order built the way they want it, quickly, without a sit-down price.</p>
+<ul>
+  <li><strong>Lunch:</strong> medical and office employees on tight schedules — build-your-own keeps the line moving and the ticket predictable.</li>
+  <li><strong>Families:</strong> chicken tenders and fries are the two most requested kid items in fast casual; parents get the sandwich bar, kids get the basket.</li>
+  <li><strong>Evenings &amp; teams:</strong> after-practice groups feed big and cheap — tenders trays by the dozen travel well for takeout.</li>
+  <li><strong>Delivery-ready:</strong> breaded chicken holds better than pizza in a delivery bag, and a sauce-forward menu photographs well on the apps.</li>
+</ul>
+
+<h2>3 · The Food</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Build-Your-Own Sandwich — one price, stack it your way</h3>
+    <ul>
+      <li><span class="tag">Step 1</span> Base: The Classic (buttermilk-breaded breast) · Hot Oak (cayenne-glazed) · Grilled</li>
+      <li><span class="tag">Step 2</span> Bun: buttered brioche · potato roll · lettuce wrap</li>
+      <li><span class="tag">Step 3</span> Toppings: crinkle-cut pickles, house slaw, applewood bacon, fried jalapeños, pepper jack, tomato, shredded lettuce</li>
+      <li><span class="tag">Step 4</span> Sauce: see the signature trio</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Tenders &amp; Sides</h3>
+    <ul>
+      <li><strong>Tenders basket</strong> — hand-breaded tenders, choice of sauce or dry rub; 3 / 5 / dozen trays</li>
+      <li><strong>Fries</strong> — hand-cut regular or waffle, season-salt or plain</li>
+      <li><strong>Coleslaw</strong> — the cooling side the sandwich was built for</li>
+      <li><strong>Drinks</strong> — sweet tea, lemonade, fountain; shakes if equipment allows</li>
+      <li><strong>Combo</strong> — sandwich or 3-tenders + fries + drink</li>
+    </ul>
+  </div>
+</div>
+<h3 style="margin-top:16px">The Signature Sauce Trio</h3>
+<ul>
+  <li><strong>Oak Gold</strong> — honey-mustard with a brown-sugar warmth; the family-friendly default.</li>
+  <li><strong>Stone Heat</strong> — buttermilk-ranch base with cayenne and a vinegar bite for the Hot Oak crowd.</li>
+  <li><strong>Crisp Sauce</strong> — the house secret: smoky, slightly sweet, mayo-forward; the sauce people come back for.</li>
+</ul>
+
+<h2>4 · Visual Mockup — Storefront</h2>
+<p class="note">Concept elevation of the converted storefront: existing footprint, new sign band, window graphics, and exterior menu board. Palette below the elevation.</p>
+
+<div class="mockup-wrap">
+  <div class="storefront">
+    <div class="facade">
+      <div class="signband">
+        <div class="name">CRISP OAK</div>
+        <div class="tagline">Stack It Your Way</div>
+        <div class="accent"></div>
+      </div>
+      <div class="cols">
+        <div class="glass">
+          <div class="windowdecal">
+            <div class="decal-big">Now Stacking</div>
+            Breaded chicken sandwiches · tenders · hand-cut fries<br>
+            <span style="color:#b5551f;font-weight:bold">Try all three sauces — Oak Gold · Stone Heat · Crisp Sauce</span>
+          </div>
+        </div>
+        <div class="door">
+          <div class="glass2"></div>
+          <div class="push"></div>
+          <div class="hours">OPEN DAILY · DINE-IN · TAKEOUT · DELIVERY</div>
+        </div>
+      </div>
+      <div class="cols" style="border-top:none">
+        <div class="menuboard">
+          <h4>Today at Crisp Oak</h4>
+          <div class="row"><span>Build-Your-Own Sandwich</span><span>$9.79</span></div>
+          <div class="row"><span>Tenders Basket (3) + fries</span><span>$8.49</span></div>
+          <div class="row"><span>Combo · sandwich + fries + drink</span><span>$12.99</span></div>
+          <div class="row"><span>Family Tray · dozen tenders + 2 fries</span><span>$29.99</span></div>
+          <div class="dots">
+            <div class="sauce" style="background:#e9c46a"></div>
+            <div class="sauce" style="background:#d96b2b"></div>
+            <div class="sauce" style="background:#8a5a33"></div>
+          </div>
+        </div>
+        <div style="background:repeating-linear-gradient(90deg,#e5ded0 0 22px,#efe9db 22px 44px);min-height:210px"></div>
+      </div>
+    </div>
+    <div class="sidewalk"></div>
+  </div>
+  <div class="palette">
+    <div class="sw" style="background:#1e4d3b">OAK GREEN<br>#1E4D3B</div>
+    <div class="sw" style="background:#f7f1e3;color:#22271f;border:1px solid #d8cfba">CREAM<br>#F7F1E3</div>
+    <div class="sw" style="background:#d96b2b">BURNT ORANGE<br>#D96B2B</div>
+    <div class="sw" style="background:#e9c46a;color:#22271f">HONEY GOLD<br>#E9C46A</div>
+  </div>
+</div>
+
+<h2>5 · Getting From Pizza to Chicken</h2>
+<ul>
+  <li><strong>Franchise &amp; lease first:</strong> confirm exit/sunset terms in the current franchise agreement and get landlord consent for the new sign and use before spending on buildout.</li>
+  <li><strong>Kitchen conversion:</strong> the pizza deck/oven hood makes way for a two- or four-basket fry line plus a filtration station; walk-in and prep tables largely stay. Pull the city health permit plan review before ordering hoods or fryers.</li>
+  <li><strong>Phased signage:</strong> repaint the band, swap the channel letters for "CRISP OAK", and wrap the windows in week one so the concept is visible while the kitchen is converted.</li>
+  <li><strong>Staffing:</strong> bread-and-fry stations train in days, not weeks — counter staff carry over from the pizza operation.</li>
+  <li><strong>Soft open:</strong> a week of discounted combos for the Stone Oak medical offices and school sports teams builds the lunch habit before the grand opening.</li>
+</ul>
+
+<h2>6 · Opening Offers</h2>
+<ul>
+  <li><strong>Sauce Flight Free</strong> — every sandwich comes with all three dips for opening month; customers pick their favorite, staff ask which one won.</li>
+  <li><strong>Team Tray Tuesday</strong> — dozen-tender trays at team pricing for coaches and practice nights.</li>
+  <li><strong>Med-ID Combo</strong> — standing combo discount for badge-holders at the Stone Oak medical offices.</li>
+</ul>
+
+<footer>
+  Prepared by Crisp Oak concept team · Stone Oak Parkway, San Antonio, TX · This document is a concept proposal; menu pricing shown is illustrative and subject to owner review.
+</footer>
+
+</div>
+</body>
+</html>
