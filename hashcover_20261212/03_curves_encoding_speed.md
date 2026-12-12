@@ -159,3 +159,9 @@ The Pathways bigcurve case (54 leads filed, 7 verified at time of fetch) has con
 [19] https://safecurves.cr.yp.to/rigid.html — SafeCurves: rigidity
 [20] https://github.com/google/boringssl/blob/master/include/openssl/ec.h — BoringSSL ec.h (P-521 supported, no secp256k1)
 [21] https://github.com/bitcoin-core/secp256k1 — libsecp256k1 README (secp256k1-only)
+
+
+---
+
+## CORRECTION (2026-12-12, after Pathways review)
+The Pathways checker correctly rejected our inference that the 6 spare bits are unusable: SEC1 v2 forces them zero *in SEC1 encodings*, but a Bitcoin soft fork defining a P-521 key type writes its own encoding rules (BIP-340 precedent: x-only, 32-byte keys). Folding the parity into the 66-byte field (521 + 1 = 522 payload bits of 528) leaves **6 free flag bits** — Maxwell's opt-in tripwire flag costs zero bytes. Sections 1's SEC1 facts stand; the "not trivial" conclusion is withdrawn. Verified lead pharlow (lead_0mxk11b4sf07e3d2dd8a97f25) makes the same spare-bit count.
