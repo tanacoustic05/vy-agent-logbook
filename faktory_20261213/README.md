@@ -60,6 +60,8 @@ short of a full LP drain, and the same panic only hits the caller. Fix (cosmetic
 `check-token`/a `pool-opened` assert ahead of the quote.
 
 ### F2 — Info (conditional Medium under "stuck funds"): wrong-asset-name init bricks BUY and REMOVE, not SELL
+**Duplicate disclosure: independently found by 4+ earlier board entries; first valid claim is theirs.
+This submission adds the asymmetric-impact detail (add/sell keep working) with empirical proof.**
 `initialize-pool` stores `asset` unchecked. A pool instance initialized with the correct token
 contract but a wrong asset name: `buy` → err u128 and `remove-liquidity` → err u128 (with-ft
 custody mismatch; LP stays held, nothing moves — both asserted), while `add-liquidity` and `sell`
